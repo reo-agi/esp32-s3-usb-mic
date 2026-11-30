@@ -166,6 +166,20 @@ The firmware links the GPL-3.0 library, so the firmware as a whole is GPL-3.0. T
 
 Issues and ideas are welcome. Code PRs are not accepted for now, to keep licence ownership single-sourced — if the licence ever needs to change, nobody else's consent is required.
 
+## How this was made
+
+This repository was built in a human–agent loop, and that shapes what you are reading.
+
+The assistant was **HanaAgent** running **DeepSeek**. The model version is deliberately left out: the protocol is about questions and thresholds, not about a particular model.
+
+The division of labour is worth stating plainly:
+
+- **The assistant wrote the prose.** This README, the three references, the repository description and the protocol in [SKILL.md](SKILL.md) were all drafted by the assistant, working from the build session.
+- **The human made the engineering decisions.** The gain, the high-pass corner (110Hz), keeping the GPL library instead of spending a day replacing the USB stack, which failures were worth chasing, and what "good enough" sounds like. None of those came from the assistant.
+- **The protocol was not written up afterwards.** It was extracted from the build while it was happening: the assistant asked, the human wired and reported what the LED did, and the branches exist because answers went wrong there first. "Press RST after flashing" is in there because the firmware once sat in download mode while looking perfectly flashed.
+
+If you use the skill, you are reading a record of one real build, generalised — not a specification written by someone who never touched the board.
+
 ## Credits
 
 The denoise parameters (cascaded biquads, asymmetric gate timing, limiter behaviour) were first calibrated on a PC against real recordings and then ported into the firmware. Every number in `references/tuning.md` states how it was measured, so you can re-measure it yourself.

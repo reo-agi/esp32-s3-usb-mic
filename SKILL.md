@@ -191,3 +191,5 @@ Anything less is not finished.
 ## Licence and lineage
 
 Firmware and scripts: GPL-3.0-or-later (the firmware links GPL-3.0 `arduino-audio-tools`, so GPL is the only valid licence for the combined work). Text and images: same repository licence unless stated otherwise. Upstream: `pschatzmann/arduino-audio-tools` 1.2.6, ESP32 Arduino core 3.3.12 (LGPL-2.1-or-later).
+
+Extracted from a real build session: the assistant (HanaAgent with DeepSeek) asked the questions and drafted all of the prose, including this file; the human made every physical and engineering decision. The stage boundaries and the branches come from that session rather than from theory.
