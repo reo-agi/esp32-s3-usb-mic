@@ -1,0 +1,10 @@
+# Normalise line endings: stored as LF in the repository, checked out per platform.
+# Without this, a Windows contributor produces a whole-file diff.
+* text=auto
+
+# Binary assets (photos, audio) must never be text-normalised
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav  binary
+*.flac binary

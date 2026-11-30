@@ -1,0 +1,25 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Arduino build output
+build/
+build_*/
+*.bin
+*.elf
+*.map
+
+# Recordings (never commit test audio)
+*.wav
+*.flac
+_samples/
+
+# Editors
+.vscode/
+.idea/
