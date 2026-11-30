@@ -36,4 +36,4 @@ First public release. The repository doubles as an agent skill (`SKILL.md`), so 
 - Soft clipping alone still bangs on loud input; a real limiter has to come first
 
 **Licence**
-- GPL-3.0, because the firmware links the GPL-3.0 `arduino-audio-tools` library; an MIT licence cannot stand for the combined work
+- GPL-3.0. This is mandatory rather than a preference: the firmware links a GPL-3.0 library, so no permissive licence can cover the combined work. A permissive header on top of a GPL dependency would be a licence violation, not a kindness.

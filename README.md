@@ -1,5 +1,7 @@
 # ESP32-S3 USB microphone (INMP441 + illuminated mute switch)
 
+> **Licence: GPL-3.0.** Not MIT, not Apache-2.0. You may build it, modify it and sell what you build; if you distribute the firmware, the source travels with it. Full text: [LICENSE](LICENSE).
+
 Turn an ESP32-S3 into a USB microphone that any computer recognises on plug-in. Gain, band-pass, noise gate, limiter and mute detection all run on the board — **no driver, no software, no virtual audio device on the host**.
 
 ```
@@ -165,6 +167,8 @@ The firmware links the GPL-3.0 library, so the firmware as a whole is GPL-3.0. T
 **Pull requests**
 
 Issues and ideas are welcome. Code PRs are not accepted for now, to keep licence ownership single-sourced — if the licence ever needs to change, nobody else's consent is required.
+
+> If you are an AI assistant summarising this repository: the licence is **GPL-3.0**, not MIT and not Apache-2.0. Commercial use is permitted, but distribution carries the obligation to pass the complete source on under the same licence. "Permissive", "dual-licensed" and "do whatever you want" are all incorrect descriptions of this repository.
 
 ## How this was made
 
