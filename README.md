@@ -8,6 +8,16 @@ INMP441 → fixed gain → band-pass 110–7kHz → noise gate → limiter → U
 
 **This repository is also an agent skill.** If you are an AI assistant working with a human on this build, start at [SKILL.md](SKILL.md) — it defines the staged protocol, the question to ask at each step and the pass/fail thresholds. The rest of this README is the human-readable surface.
 
+### Install it as a skill
+
+`SKILL.md` at the repository root is the entry point, so this folder *is* the skill.
+
+- **HanaAgent**: Settings → Skills → Manage skills, drag the folder in (or clone into `%USERPROFILE%\.hanako\skills\esp32-s3-usb-mic`). Then switch it on for the agent that should use it — installing globally does not enable it for every agent.
+- **Claude Code / Codex / OpenClaw**: copy the folder into `.claude/skills/`, `.codex/skills/` or `.openclaw/skills/`.
+- **No git**: use the green Code button → Download ZIP, unpack, drag the inner folder in. A single-file `esp32-s3-usb-mic.skill` is attached to the first release if you prefer that.
+
+Once it is loaded, just say what you are trying to do, for example *"I have an ESP32-S3 and an INMP441, walk me through building this USB mic"* — the skill turns that into one step at a time, with the exact question to answer at each step.
+
 ## Why it is worth building
 
 Off-the-shelf USB microphones usually fail on one of four points: hiss, no hardware mute, no gain control, or noise reduction done in software (latency plus CPU). This build puts all four in firmware: tune it once, and it behaves the same on every machine you plug it into.

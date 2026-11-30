@@ -8,6 +8,9 @@ __pycache__/
 venv/
 .venv/
 
+# Packaged skill artifact (built locally, attached to a release)
+dist/
+
 # Arduino build output
 build/
 build_*/
